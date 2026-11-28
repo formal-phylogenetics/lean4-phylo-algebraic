@@ -59,7 +59,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Evans, Speed (1993), [Invariants of Some Probability Models Used in Phylogenetic Inference](https://doi.org/10.1214/aos/1176349030)
 - [ ] Navidi, Churchill, von Haeseler (1993), [Phylogenetic Inference: Linear Invariants and Maximum Likelihood](https://doi.org/10.2307/2532566)
 - [ ] Hendy, Penny (1993), [Spectral Analysis of Phylogenetic Data](https://doi.org/10.1007/BF02638451)
-- [ ] M., Y. (1995), [Classifying and Counting Linear Phylogenetic Invariants for the Jukes–Cantor Model](https://doi.org/10.1089/cmb.1995.2.39)
+- [ ] Steel, Fu (1995), [Classifying and Counting Linear Phylogenetic Invariants for the Jukes–Cantor Model](https://doi.org/10.1089/cmb.1995.2.39)
 - [ ] Ferretti, Sankoff (1995), [Phylogenetic invariants for more general evolutionary models](https://doi.org/10.1006/jtbi.1995.0052)
 - [ ] Waddell, Penny, Moore (1997), [Hadamard conjugations and modeling sequence evolution with unequal rates across sites](https://doi.org/10.1006/mpev.1997.0405)
 - [ ] Sankoff, Blanchette (1999), [Probability models for genome rearrangement and linear invariants for phylogenetic inference](https://doi.org/10.1145/299432.299506)

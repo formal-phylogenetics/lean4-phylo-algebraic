@@ -181,15 +181,15 @@ root = "Hendy1993"
 status = "todo"
 
 [[paper]]
-id = "m1995"
+id = "steel1995-classifying"
 family = 1
 order = 11
-authors = "M., Y."
+authors = "Steel, Fu"
 year = "1995"
 title = "Classifying and Counting Linear Phylogenetic Invariants for the Jukes–Cantor Model"
 url = "https://doi.org/10.1089/cmb.1995.2.39"
 kind = "theory"
-root = "M1995"
+root = "Steel1995Classifying"
 status = "todo"
 
 [[paper]]
