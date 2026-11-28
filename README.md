@@ -27,11 +27,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Phylogenetic invariants and Fourier methods](#1-phylogenetic-invariants-and-fourier-methods) | 7 | 0 | 0 | 0 | 7 |
-| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 7 | 0 | 0 | 0 | 7 |
-| [3. Mixture models and nonidentifiability](#3-mixture-models-and-nonidentifiability) | 5 | 0 | 0 | 0 | 5 |
-| [4. Spectral and algebraic reconstruction algorithms](#4-spectral-and-algebraic-reconstruction-algorithms) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **22** | **0** | **0** | **0** | **22** |
+| [1. Phylogenetic invariants and Fourier methods](#1-phylogenetic-invariants-and-fourier-methods) | 33 | 0 | 0 | 0 | 33 |
+| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 37 | 0 | 0 | 0 | 37 |
+| [3. Mixture models and nonidentifiability](#3-mixture-models-and-nonidentifiability) | 15 | 0 | 0 | 0 | 15 |
+| [4. Spectral and algebraic reconstruction algorithms](#4-spectral-and-algebraic-reconstruction-algorithms) | 9 | 0 | 0 | 0 | 9 |
+| **All** | **94** | **0** | **0** | **0** | **94** |
 
 <!-- END catalog:summary -->
 
@@ -49,35 +49,107 @@ the algebra it rests on is here.
 
 - [ ] Lake (1987), [A Rate-Independent Technique for Analysis of Nucleic Acid Sequences: Evolutionary Parsimony](https://doi.org/10.1093/oxfordjournals.molbev.a040433)
 - [ ] Cavender, Felsenstein (1987), [Invariants of Phylogenies in a Simple Case with Discrete States](https://doi.org/10.1007/BF01890075)
-- [ ] Evans, Speed (1993), [Invariants of Some Probability Models Used in Phylogenetic Inference](https://doi.org/10.1214/aos/1176349030)
+- [ ] Hendy, Penny (1989), [A Framework for the Quantitative Study of Evolutionary Trees](https://doi.org/10.2307/2992396)
+- [ ] Fu, Li (1992), [Construction of linear invariants in phylogenetic inference](https://doi.org/10.1016/0025-5564(92)90045-x)
+- [ ] Fu, Li (1992), [Necessary and sufficient conditions for the existence of linear invariants in phylogenetic inference](https://doi.org/10.1016/0025-5564(92)90056-3)
+- [ ] Székely et al. (1993), [A Fourier inversion formula for evolutionary trees](https://doi.org/10.1016/0893-9659(93)90004-7)
 - [ ] Székely, Steel, Erdős (1993), [Fourier Calculus on Evolutionary Trees](https://doi.org/10.1006/aama.1993.1011)
+- [ ] Evans, Speed (1993), [Invariants of Some Probability Models Used in Phylogenetic Inference](https://doi.org/10.1214/aos/1176349030)
+- [ ] Navidi, Churchill, von Haeseler (1993), [Phylogenetic Inference: Linear Invariants and Maximum Likelihood](https://doi.org/10.2307/2532566)
 - [ ] Hendy, Penny (1993), [Spectral Analysis of Phylogenetic Data](https://doi.org/10.1007/BF02638451)
+- [ ] M., Y. (1995), [Classifying and Counting Linear Phylogenetic Invariants for the Jukes–Cantor Model](https://doi.org/10.1089/cmb.1995.2.39)
+- [ ] Ferretti, Sankoff (1995), [Phylogenetic invariants for more general evolutionary models](https://doi.org/10.1006/jtbi.1995.0052)
+- [ ] Waddell, Penny, Moore (1997), [Hadamard conjugations and modeling sequence evolution with unequal rates across sites](https://doi.org/10.1006/mpev.1997.0405)
+- [ ] Sankoff, Blanchette (1999), [Probability models for genome rearrangement and linear invariants for phylogenetic inference](https://doi.org/10.1145/299432.299506)
 - [ ] Allman, Rhodes (2003), [Phylogenetic Invariants for the General Markov Model of Sequence Mutation](https://doi.org/10.1016/j.mbs.2003.08.004)
+- [ ] Bashford et al. (2003), [U(1) × U(1) × U(1) symmetry of the Kimura 3ST model and phylogenetic branching processes](https://doi.org/10.1088/0305-4470/37/8/l01)
+- [ ] Eriksson (2004), [Toric ideals of homogeneous phylogenetic models](https://doi.org/10.1145/1005285.1005308)
+- [ ] Sturmfels, Sullivant (2005), [Toric Ideals of Phylogenetic Invariants](https://doi.org/10.1089/cmb.2005.12.204)
 - [ ] Allman, Rhodes (2008), [Phylogenetic Ideals and Varieties for the General Markov Model](https://doi.org/10.1016/j.aam.2006.10.002)
+- [ ] Michałek (2011), [Geometry of phylogenetic group-based models](https://doi.org/10.1016/j.jalgebra.2011.05.016)
+- [ ] Casanellas, Fernández-Sánchez (2011), [Relevant phylogenetic invariants of evolutionary models](https://doi.org/10.1016/j.matpur.2010.11.002)
+- [ ] Rusinko, Hipp (2012), [Invariant based quartet puzzling](https://doi.org/10.1186/1748-7188-7-35)
+- [ ] Donten-Bury, Michalek (2012), [Phylogenetic invariants for group-based models](https://doi.org/10.18409/jas.v3i1.15)
+- [ ] Allman, Rhodes, Taylor (2014), [A Semialgebraic Description of the General Markov Model on Phylogenetic Trees](https://doi.org/10.1137/120901568)
+- [ ] Casanellas, Fernández-Sánchez (2021), [Rank Conditions on Phylogenetic Networks](https://doi.org/10.1007/978-3-030-84800-2_11)
+- [ ] Gross, Krone, Martin (2023), [Dimensions of Level-1 Group-Based Phylogenetic Networks](https://doi.org/10.1007/s11538-024-01314-z)
+- [ ] Cox, Gross, Martin (2024), [Group-Based Phylogenetic Models on 3-Sunlet Networks](https://arxiv.org/abs/2409.17894)
+- [ ] Cummings, Hollering, Manon (2024), [Invariants for level-1 phylogenetic networks under the Cavendar-Farris-Neyman model](https://doi.org/10.1016/j.aam.2023.102633)
+- [ ] Frohn et al. (2024), [Invariants for level-1 phylogenetic networks under the random walk 4-state Markov model](https://arxiv.org/abs/2407.11720)
+- [ ] Homs et al. (2025), [Computing phylogenetic invariants for time-reversible models: from TN93 to its submodels](https://doi.org/10.2139/ssrn.5550000)
+- [ ] Casanellas, Fernández-Sánchez (2025), [Phylogenetic Invariants: From the General Markov to Equivariant Models](https://doi.org/10.1137/24m1644821)
+- [ ] Cummings et al. (2025), [The Pfaffian Structure of CFN Phylogenetic Networks](https://doi.org/10.1007/s00285-025-02330-w)
+- [ ] Martin et al. (2026), [Algebraic Invariants for Inferring 4-Leaf Semi-Directed Phylogenetic Networks](https://doi.org/10.1093/sysbio/syaf071)
 
 ### 2. Topological and parametric identifiability
 
+- [ ] Kruskal (1977), [Three-way arrays: rank and uniqueness of trilinear decompositions, with application to arithmetic complexity and statistics](https://doi.org/10.1016/0024-3795(77)90069-6)
 - [ ] Steel (1994), [Recovering a Tree from the Leaf Colourations It Generates Under a Markov Model](https://doi.org/10.1016/0893-9659(94)90024-8)
 - [ ] Chang (1996), [Full Reconstruction of Markov Models on Evolutionary Trees: Identifiability and Consistency](https://doi.org/10.1016/S0025-5564(96)00075-2)
+- [ ] Cryan, Goldberg, Goldberg (1998), [Evolutionary trees can be learned in polynomial time in the two-state general Markov model](https://doi.org/10.1109/sfcs.1998.743494)
 - [ ] Allman, Rhodes (2004), [Quartets and Parameter Recovery for the General Markov Model of Sequence Mutation](https://doi.org/10.1155/S1687120004020283)
+- [ ] Evans, Warnow (2004), [Unidentifiable divergence times in rates-across-sites models](https://doi.org/10.1109/tcbb.2004.34)
 - [ ] Allman, Rhodes (2006), [The Identifiability of Tree Topology for Phylogenetic Models, Including Covarion and Mixture Models](https://doi.org/10.1089/cmb.2006.13.1101)
-- [ ] Allman, Rhodes (2008), [Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites](https://doi.org/10.1016/j.mbs.2007.09.001)
 - [ ] Allman, Ané, Rhodes (2008), [Identifiability of a Markovian Model of Molecular Evolution with Gamma-Distributed Rates](https://doi.org/10.1239/aap/1208358894)
-- [ ] Xue, Legried, Fan (2026), [Joint Identifiability of Ancestral Sequence, Phylogeny, and Mutation Rates Under an Indel Model](https://doi.org/10.1177/15578666261504447)
+- [ ] Allman, Rhodes (2008), [Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites](https://doi.org/10.1016/j.mbs.2007.09.001)
+- [ ] Steel (2009), [A basic limitation on inferring phylogenies by pairwise sequence comparisons](https://doi.org/10.1016/j.jtbi.2008.10.010)
+- [ ] Allman, Matias, Rhodes (2009), [Identifiability of parameters in latent structure models with many observed variables](https://doi.org/10.1214/09-aos689)
+- [ ] Allman, Rhodes (2009), [The identifiability of covarion models in phylogenetics.](https://doi.org/10.1109/tcbb.2008.52)
+- [ ] Allman, Holder, Rhodes (2010), [Estimating trees from filtered data: identifiability of models for morphological phylogenetics.](https://doi.org/10.1016/j.jtbi.2009.12.001)
+- [ ] Wu, Susko (2010), [Rate-variation need not defeat phylogenetic inference through pairwise sequence comparisons](https://doi.org/10.1016/j.jtbi.2009.12.022)
+- [ ] Chai, Housworth (2011), [On Rogers' Proof of Identifiability for the GTR + Γ + I Model](https://doi.org/10.1093/sysbio/syr023)
+- [ ] Ponciano et al. (2012), [Assessing Parameter Identifiability in Phylogenetic Models Using Data Cloning](https://doi.org/10.1093/sysbio/sys055)
+- [ ] Mossel, Roch (2013), [Identifiability and inference of non-parametric rates-across-sites models on large-scale phylogenies](https://doi.org/10.1007/s00285-012-0571-4)
+- [ ] McGahan (2016), [GTR+Gamma+I model identifiability using a discrete gamma distribution](https://math.indiana.edu/documents/reu/reu2016.pdf)
+- [ ] Gross, Long (2017), [Distinguishing Phylogenetic Networks](https://doi.org/10.1137/17m1134238)
+- [ ] Kaehler (2017), [Full reconstruction of non-stationary strand-symmetric models on rooted phylogenies](https://doi.org/10.1016/j.jtbi.2017.03.007)
+- [ ] Francis, Moulton (2018), [Identifiability of tree-child phylogenetic networks under a probabilistic recombination-mutation model of evolution](https://doi.org/10.1016/j.jtbi.2018.03.011)
+- [ ] Hollering, Sullivant (2019), [Identifiability in Phylogenetics using Algebraic Matroids](https://arxiv.org/abs/1909.13754)
+- [ ] Durden, Sullivant (2019), [Identifiability of Phylogenetic Parameters from k-mer Data Under the Coalescent](https://doi.org/10.1007/s11538-018-0399-1)
+- [ ] Borges, Kosiol (2020), [Consistency and identifiability of the polymorphism-aware phylogenetic models](https://doi.org/10.1016/j.jtbi.2019.110074)
+- [ ] Gross et al. (2021), [Distinguishing level-1 phylogenetic networks on the basis of data generated by Markov processes.](https://doi.org/10.1007/s00285-021-01653-8)
+- [ ] Legried, Terhorst (2022), [A class of identifiable phylogenetic birth–death models](https://doi.org/10.1073/pnas.2119513119)
+- [ ] Legried, Terhorst (2022), [Identifiability and inference of phylogenetic birth-death models](https://doi.org/10.1101/2022.08.26.505438)
+- [ ] Tiley, Liu, Solís-Lemus (2023), [Extracting diamonds: Identifiability of 4-node cycles in level-1 phylogenetic networks under a pseudolikelihood coalescent model](https://doi.org/10.1101/2023.10.25.564087)
+- [ ] Xu, Ané (2023), [Identifiability of local and global features of phylogenetic networks from average distances](https://doi.org/10.1007/s00285-022-01847-8)
+- [ ] Casanellas, Garrote-López, Zwiernik (2024), [Identifiability in robust estimation of tree structured models](https://doi.org/10.3150/22-bej1477)
+- [ ] Kubatko, Leonard, Chifman (2024), [Identifiability of speciation times under the multispecies coalescent](https://doi.org/10.1016/j.jtbi.2024.111927)
+- [ ] Englander et al. (2025), [Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model](https://doi.org/10.1101/2025.04.18.649493)
+- [ ] random-notes contributors (2026), [Four taxa identify the F81 model with gamma rates and invariant sites](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/f81-gamma-invariant/paper/paper.tex)
+- [ ] random-notes contributors (2026), [Identifying covarion trees with arbitrarily many hidden classes](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/covarion-identifiability/paper.tex)
+- [ ] random-notes contributors (2026), [Identifying discrete site rates and an unrooted phylogeny from pairwise sequence distributions](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/finite-rate-pairwise/paper/paper.tex)
+- [ ] random-notes contributors (2026), [Identifying gamma rate variation from three taxa without a molecular clock](https://github.com/vltanh/random-notes/blob/ac6b9c4a5a41109ccebf2f9197caccfc4caaed23/pairwise-rate-calibration/paper.tex)
+- [ ] Brits et al. (2026), [On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks](https://arxiv.org/abs/2607.12919)
 
 ### 3. Mixture models and nonidentifiability
 
 - [ ] Matsen, Steel (2007), [Phylogenetic Mixtures on a Single Tree Can Mimic a Tree of Another Topology](https://doi.org/10.1080/10635150701627304)
 - [ ] Štefankovič, Vigoda (2007), [Phylogeny of Mixture Models: Robustness of Maximum Likelihood and Non-Identifiable Distributions](https://doi.org/10.1089/cmb.2006.0126)
+- [ ] Matsen, Mossel, Steel (2008), [Mixed-up Trees: the Structure of Phylogenetic Mixtures](https://doi.org/10.1007/s11538-007-9293-y)
 - [ ] Allman et al. (2011), [Identifiability of Two-Tree Mixtures for Group-Based Models](https://doi.org/10.1109/TCBB.2010.79)
+- [ ] Mossel, Roch (2011), [Phylogenetic mixtures: Concentration of measure in the large-tree limit](https://doi.org/10.1214/11-aap837)
 - [ ] Rhodes, Sullivant (2012), [Identifiability of Large Phylogenetic Mixture Models](https://doi.org/10.1007/s11538-011-9672-2)
+- [ ] Sullivant (2012), [The Disentangling Number for Phylogenetic Mixtures](https://doi.org/10.1137/110843459)
+- [ ] Casanellas, Fernández-Sánchez, Kedzierska (2012), [The space of phylogenetic mixtures for equivariant models](https://doi.org/10.1186/1748-7188-7-33)
 - [ ] Allman, Rhodes, Sullivant (2012), [When Do Phylogenetic Mixture Models Mimic Other Phylogenetic Models?](https://doi.org/10.1093/sysbio/sys064)
+- [ ] Long, Sullivant (2015), [Identifiability of 3-class Jukes–Cantor mixtures](https://doi.org/10.1016/j.aam.2014.12.003)
+- [ ] Casanellas, Steel (2017), [Phylogenetic mixtures and linear invariants for equal input models](https://doi.org/10.1007/s00285-016-1055-8)
+- [ ] Baños et al. (2019), [Dimensions of Group-Based Phylogenetic Mixtures.](https://doi.org/10.1007/s11538-018-0489-0)
+- [ ] Yourdkhani, Allman, Rhodes (2021), [Parameter Identifiability for a Profile Mixture Model of Protein Evolution](https://doi.org/10.1089/cmb.2020.0315)
+- [ ] Baños, Susko, Roger (2024), [Is Over-parameterization a Problem for Profile Mixture Models?](https://doi.org/10.1093/sysbio/syad063)
+- [ ] Kagy, Sullivant (2026), [Identifiability of Large Phylogenetic Mixtures for Many Phylogenetic Model Structures](https://doi.org/10.1007/s11538-026-01782-5)
 
 ### 4. Spectral and algebraic reconstruction algorithms
 
+- [ ] Rius, Fernández-Sánchez (2005), [A new phylogenetic reconstruction method based on invariants](https://www.semanticscholar.org/paper/1028f98912522475585a4a34df6f06fcc95454d4)
 - [ ] Eriksson (2005), [Tree Construction Using Singular Value Decomposition](https://doi.org/10.1017/CBO9780511610684.023)
 - [ ] Casanellas, Fernández-Sánchez (2007), [Performance of a New Invariants Method on Homogeneous and Nonhomogeneous Quartet Trees](https://doi.org/10.1093/molbev/msl153)
+- [ ] Kedzierska et al. (2011), [SPIn: Model Selection for Phylogenetic Mixtures via Linear Invariants](https://doi.org/10.1093/molbev/msr259)
+- [ ] Holland, Jarvis, Sumner (2013), [Low-Parameter Phylogenetic Inference Under the General Markov Model](https://doi.org/10.1093/sysbio/sys072)
 - [ ] Fernández-Sánchez, Casanellas (2016), [Invariant Versus Classical Quartet Inference When Evolution Is Heterogeneous Across Sites and Lineages](https://doi.org/10.1093/sysbio/syv086)
+- [ ] Jaffe et al. (2020), [Spectral neighbor joining for reconstruction of latent tree Models](https://doi.org/10.1137/20m1365715)
+- [ ] Barton et al. (2022), [Statistical learning with phylogenetic network invariants](https://arxiv.org/abs/2211.11919)
+- [ ] Wu, Solís-Lemus (2024), [Ultrafast learning of four-node hybridization cycles in phylogenetic networks using algebraic invariants](https://doi.org/10.1093/bioadv/vbae014)
 
 <!-- END catalog:papers -->
 

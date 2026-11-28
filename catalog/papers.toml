@@ -3,14 +3,16 @@
 # parameters.
 #
 # Started on 2026-11-25 from the maintainer's division of the collection into hubs of inference and
-# hubs of theory. Authors, years, titles and links were checked against Crossref. Each formalization
-# records the exact citation in its Phase 0, and corrects the entry here.
+# hubs of theory. The families, their papers and the order of the papers in each, by year, are those
+# of the maintainer's catalogue of the field (2026-11-28). The citations of the entries made before
+# it were checked against Crossref; the others are the catalogue's. Each formalization records the
+# exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
 #               one, otherwise first author and year, with a keyword when two papers would share it
 #   family      the [[family]] it belongs to (each paper is in exactly one)
-#   order       its place in the family, by priority
+#   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability or characterization theorem), "theory+algorithm",
 #               or "method"
@@ -77,21 +79,57 @@ root = "Cavender1987"
 status = "todo"
 
 [[paper]]
-id = "evans1993"
+id = "hendy1989"
 family = 1
 order = 3
-authors = "Evans, Speed"
-year = "1993"
-title = "Invariants of Some Probability Models Used in Phylogenetic Inference"
-url = "https://doi.org/10.1214/aos/1176349030"
+authors = "Hendy, Penny"
+year = "1989"
+title = "A Framework for the Quantitative Study of Evolutionary Trees"
+url = "https://doi.org/10.2307/2992396"
+kind = "method"
+root = "Hendy1989"
+status = "todo"
+
+[[paper]]
+id = "fu1992-construction"
+family = 1
+order = 4
+authors = "Fu, Li"
+year = "1992"
+title = "Construction of linear invariants in phylogenetic inference"
+url = "https://doi.org/10.1016/0025-5564(92)90045-x"
 kind = "theory"
-root = "Evans1993"
+root = "Fu1992Construction"
+status = "todo"
+
+[[paper]]
+id = "fu1992-necessary"
+family = 1
+order = 5
+authors = "Fu, Li"
+year = "1992"
+title = "Necessary and sufficient conditions for the existence of linear invariants in phylogenetic inference"
+url = "https://doi.org/10.1016/0025-5564(92)90056-3"
+kind = "theory"
+root = "Fu1992Necessary"
+status = "todo"
+
+[[paper]]
+id = "szekely1993-fourier"
+family = 1
+order = 6
+authors = "Székely et al."
+year = "1993"
+title = "A Fourier inversion formula for evolutionary trees"
+url = "https://doi.org/10.1016/0893-9659(93)90004-7"
+kind = "theory"
+root = "Szekely1993Fourier"
 status = "todo"
 
 [[paper]]
 id = "szekely1993"
 family = 1
-order = 4
+order = 7
 authors = "Székely, Steel, Erdős"
 year = "1993"
 title = "Fourier Calculus on Evolutionary Trees"
@@ -101,9 +139,33 @@ root = "Szekely1993"
 status = "todo"
 
 [[paper]]
+id = "evans1993"
+family = 1
+order = 8
+authors = "Evans, Speed"
+year = "1993"
+title = "Invariants of Some Probability Models Used in Phylogenetic Inference"
+url = "https://doi.org/10.1214/aos/1176349030"
+kind = "theory"
+root = "Evans1993"
+status = "todo"
+
+[[paper]]
+id = "navidi1993"
+family = 1
+order = 9
+authors = "Navidi, Churchill, von Haeseler"
+year = "1993"
+title = "Phylogenetic Inference: Linear Invariants and Maximum Likelihood"
+url = "https://doi.org/10.2307/2532566"
+kind = "theory"
+root = "Navidi1993"
+status = "todo"
+
+[[paper]]
 id = "hendy1993"
 family = 1
-order = 5
+order = 10
 authors = "Hendy, Penny"
 year = "1993"
 title = "Spectral Analysis of Phylogenetic Data"
@@ -113,9 +175,57 @@ root = "Hendy1993"
 status = "todo"
 
 [[paper]]
+id = "m1995"
+family = 1
+order = 11
+authors = "M., Y."
+year = "1995"
+title = "Classifying and Counting Linear Phylogenetic Invariants for the Jukes–Cantor Model"
+url = "https://doi.org/10.1089/cmb.1995.2.39"
+kind = "theory"
+root = "M1995"
+status = "todo"
+
+[[paper]]
+id = "ferretti1995"
+family = 1
+order = 12
+authors = "Ferretti, Sankoff"
+year = "1995"
+title = "Phylogenetic invariants for more general evolutionary models"
+url = "https://doi.org/10.1006/jtbi.1995.0052"
+kind = "theory"
+root = "Ferretti1995"
+status = "todo"
+
+[[paper]]
+id = "waddell1997-hadamard"
+family = 1
+order = 13
+authors = "Waddell, Penny, Moore"
+year = "1997"
+title = "Hadamard conjugations and modeling sequence evolution with unequal rates across sites"
+url = "https://doi.org/10.1006/mpev.1997.0405"
+kind = "theory"
+root = "Waddell1997Hadamard"
+status = "todo"
+
+[[paper]]
+id = "sankoff1999"
+family = 1
+order = 14
+authors = "Sankoff, Blanchette"
+year = "1999"
+title = "Probability models for genome rearrangement and linear invariants for phylogenetic inference"
+url = "https://doi.org/10.1145/299432.299506"
+kind = "theory"
+root = "Sankoff1999"
+status = "todo"
+
+[[paper]]
 id = "allman2003"
 family = 1
-order = 6
+order = 15
 authors = "Allman, Rhodes"
 year = "2003"
 title = "Phylogenetic Invariants for the General Markov Model of Sequence Mutation"
@@ -125,9 +235,45 @@ root = "Allman2003"
 status = "todo"
 
 [[paper]]
+id = "bashford2003"
+family = 1
+order = 16
+authors = "Bashford et al."
+year = "2003"
+title = "U(1) × U(1) × U(1) symmetry of the Kimura 3ST model and phylogenetic branching processes"
+url = "https://doi.org/10.1088/0305-4470/37/8/l01"
+kind = "theory"
+root = "Bashford2003"
+status = "todo"
+
+[[paper]]
+id = "eriksson2004"
+family = 1
+order = 17
+authors = "Eriksson"
+year = "2004"
+title = "Toric ideals of homogeneous phylogenetic models"
+url = "https://doi.org/10.1145/1005285.1005308"
+kind = "theory"
+root = "Eriksson2004"
+status = "todo"
+
+[[paper]]
+id = "sturmfels2005"
+family = 1
+order = 18
+authors = "Sturmfels, Sullivant"
+year = "2005"
+title = "Toric Ideals of Phylogenetic Invariants"
+url = "https://doi.org/10.1089/cmb.2005.12.204"
+kind = "theory"
+root = "Sturmfels2005"
+status = "todo"
+
+[[paper]]
 id = "allman2008-ideals"
 family = 1
-order = 7
+order = 19
 authors = "Allman, Rhodes"
 year = "2008"
 title = "Phylogenetic Ideals and Varieties for the General Markov Model"
@@ -136,14 +282,194 @@ kind = "theory"
 root = "Allman2008Ideals"
 status = "todo"
 
+[[paper]]
+id = "michaek2011"
+family = 1
+order = 20
+authors = "Michałek"
+year = "2011"
+title = "Geometry of phylogenetic group-based models"
+url = "https://doi.org/10.1016/j.jalgebra.2011.05.016"
+kind = "theory"
+root = "Michaek2011"
+status = "todo"
+
+[[paper]]
+id = "casanellas2011"
+family = 1
+order = 21
+authors = "Casanellas, Fernández-Sánchez"
+year = "2011"
+title = "Relevant phylogenetic invariants of evolutionary models"
+url = "https://doi.org/10.1016/j.matpur.2010.11.002"
+kind = "theory"
+root = "Casanellas2011"
+status = "todo"
+
+[[paper]]
+id = "rusinko2012"
+family = 1
+order = 22
+authors = "Rusinko, Hipp"
+year = "2012"
+title = "Invariant based quartet puzzling"
+url = "https://doi.org/10.1186/1748-7188-7-35"
+kind = "method"
+root = "Rusinko2012"
+status = "todo"
+
+[[paper]]
+id = "dontenbury2012"
+family = 1
+order = 23
+authors = "Donten-Bury, Michalek"
+year = "2012"
+title = "Phylogenetic invariants for group-based models"
+url = "https://doi.org/10.18409/jas.v3i1.15"
+kind = "theory"
+root = "Dontenbury2012"
+status = "todo"
+
+[[paper]]
+id = "allman2014"
+family = 1
+order = 24
+authors = "Allman, Rhodes, Taylor"
+year = "2014"
+title = "A Semialgebraic Description of the General Markov Model on Phylogenetic Trees"
+url = "https://doi.org/10.1137/120901568"
+kind = "theory"
+root = "Allman2014"
+status = "todo"
+
+[[paper]]
+id = "casanellas2021"
+family = 1
+order = 25
+authors = "Casanellas, Fernández-Sánchez"
+year = "2021"
+title = "Rank Conditions on Phylogenetic Networks"
+url = "https://doi.org/10.1007/978-3-030-84800-2_11"
+kind = "theory"
+root = "Casanellas2021"
+status = "todo"
+
+[[paper]]
+id = "gross2023"
+family = 1
+order = 26
+authors = "Gross, Krone, Martin"
+year = "2023"
+title = "Dimensions of Level-1 Group-Based Phylogenetic Networks"
+url = "https://doi.org/10.1007/s11538-024-01314-z"
+kind = "theory"
+root = "Gross2023"
+status = "todo"
+
+[[paper]]
+id = "cox2024"
+family = 1
+order = 27
+authors = "Cox, Gross, Martin"
+year = "2024"
+title = "Group-Based Phylogenetic Models on 3-Sunlet Networks"
+url = "https://arxiv.org/abs/2409.17894"
+kind = "theory"
+root = "Cox2024"
+status = "todo"
+
+[[paper]]
+id = "cummings2024"
+family = 1
+order = 28
+authors = "Cummings, Hollering, Manon"
+year = "2024"
+title = "Invariants for level-1 phylogenetic networks under the Cavendar-Farris-Neyman model"
+url = "https://doi.org/10.1016/j.aam.2023.102633"
+kind = "theory"
+root = "Cummings2024"
+status = "todo"
+
+[[paper]]
+id = "frohn2024"
+family = 1
+order = 29
+authors = "Frohn et al."
+year = "2024"
+title = "Invariants for level-1 phylogenetic networks under the random walk 4-state Markov model"
+url = "https://arxiv.org/abs/2407.11720"
+kind = "theory"
+root = "Frohn2024"
+status = "todo"
+
+[[paper]]
+id = "homs2025"
+family = 1
+order = 30
+authors = "Homs et al."
+year = "2025"
+title = "Computing phylogenetic invariants for time-reversible models: from TN93 to its submodels"
+url = "https://doi.org/10.2139/ssrn.5550000"
+kind = "theory"
+root = "Homs2025"
+status = "todo"
+
+[[paper]]
+id = "casanellas2025"
+family = 1
+order = 31
+authors = "Casanellas, Fernández-Sánchez"
+year = "2025"
+title = "Phylogenetic Invariants: From the General Markov to Equivariant Models"
+url = "https://doi.org/10.1137/24m1644821"
+kind = "theory"
+root = "Casanellas2025"
+status = "todo"
+
+[[paper]]
+id = "cummings2025"
+family = 1
+order = 32
+authors = "Cummings et al."
+year = "2025"
+title = "The Pfaffian Structure of CFN Phylogenetic Networks"
+url = "https://doi.org/10.1007/s00285-025-02330-w"
+kind = "theory"
+root = "Cummings2025"
+status = "todo"
+
+[[paper]]
+id = "martin2026"
+family = 1
+order = 33
+authors = "Martin et al."
+year = "2026"
+title = "Algebraic Invariants for Inferring 4-Leaf Semi-Directed Phylogenetic Networks"
+url = "https://doi.org/10.1093/sysbio/syaf071"
+kind = "theory"
+root = "Martin2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 2. Topological and parametric identifiability
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "steel1994"
+id = "kruskal1977"
 family = 2
 order = 1
+authors = "Kruskal"
+year = "1977"
+title = "Three-way arrays: rank and uniqueness of trilinear decompositions, with application to arithmetic complexity and statistics"
+url = "https://doi.org/10.1016/0024-3795(77)90069-6"
+kind = "theory"
+root = "Kruskal1977"
+status = "todo"
+
+[[paper]]
+id = "steel1994"
+family = 2
+order = 2
 authors = "Steel"
 year = "1994"
 title = "Recovering a Tree from the Leaf Colourations It Generates Under a Markov Model"
@@ -155,7 +481,7 @@ status = "todo"
 [[paper]]
 id = "chang1996"
 family = 2
-order = 2
+order = 3
 authors = "Chang"
 year = "1996"
 title = "Full Reconstruction of Markov Models on Evolutionary Trees: Identifiability and Consistency"
@@ -165,9 +491,21 @@ root = "Chang1996"
 status = "todo"
 
 [[paper]]
+id = "cryan1998"
+family = 2
+order = 4
+authors = "Cryan, Goldberg, Goldberg"
+year = "1998"
+title = "Evolutionary trees can be learned in polynomial time in the two-state general Markov model"
+url = "https://doi.org/10.1109/sfcs.1998.743494"
+kind = "theory+algorithm"
+root = "Cryan1998"
+status = "todo"
+
+[[paper]]
 id = "allman2004"
 family = 2
-order = 3
+order = 5
 authors = "Allman, Rhodes"
 year = "2004"
 title = "Quartets and Parameter Recovery for the General Markov Model of Sequence Mutation"
@@ -177,9 +515,21 @@ root = "Allman2004"
 status = "todo"
 
 [[paper]]
+id = "evans2004"
+family = 2
+order = 6
+authors = "Evans, Warnow"
+year = "2004"
+title = "Unidentifiable divergence times in rates-across-sites models"
+url = "https://doi.org/10.1109/tcbb.2004.34"
+kind = "theory"
+root = "Evans2004"
+status = "todo"
+
+[[paper]]
 id = "allman2006"
 family = 2
-order = 4
+order = 7
 authors = "Allman, Rhodes"
 year = "2006"
 title = "The Identifiability of Tree Topology for Phylogenetic Models, Including Covarion and Mixture Models"
@@ -189,21 +539,9 @@ root = "Allman2006"
 status = "todo"
 
 [[paper]]
-id = "allman2008"
-family = 2
-order = 5
-authors = "Allman, Rhodes"
-year = "2008"
-title = "Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites"
-url = "https://doi.org/10.1016/j.mbs.2007.09.001"
-kind = "theory"
-root = "Allman2008"
-status = "todo"
-
-[[paper]]
 id = "allman2008-gamma"
 family = 2
-order = 6
+order = 8
 authors = "Allman, Ané, Rhodes"
 year = "2008"
 title = "Identifiability of a Markovian Model of Molecular Evolution with Gamma-Distributed Rates"
@@ -213,15 +551,351 @@ root = "Allman2008Gamma"
 status = "todo"
 
 [[paper]]
-id = "xue2026"
+id = "allman2008"
 family = 2
-order = 7
-authors = "Xue, Legried, Fan"
-year = "2026"
-title = "Joint Identifiability of Ancestral Sequence, Phylogeny, and Mutation Rates Under an Indel Model"
-url = "https://doi.org/10.1177/15578666261504447"
+order = 9
+authors = "Allman, Rhodes"
+year = "2008"
+title = "Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites"
+url = "https://doi.org/10.1016/j.mbs.2007.09.001"
+kind = "theory"
+root = "Allman2008"
+status = "todo"
+
+[[paper]]
+id = "steel2009"
+family = 2
+order = 10
+authors = "Steel"
+year = "2009"
+title = "A basic limitation on inferring phylogenies by pairwise sequence comparisons"
+url = "https://doi.org/10.1016/j.jtbi.2008.10.010"
+kind = "theory"
+root = "Steel2009"
+status = "todo"
+
+[[paper]]
+id = "allman2009-identifiability"
+family = 2
+order = 11
+authors = "Allman, Matias, Rhodes"
+year = "2009"
+title = "Identifiability of parameters in latent structure models with many observed variables"
+url = "https://doi.org/10.1214/09-aos689"
+kind = "theory"
+root = "Allman2009Identifiability"
+status = "todo"
+
+[[paper]]
+id = "allman2009-covarion"
+family = 2
+order = 12
+authors = "Allman, Rhodes"
+year = "2009"
+title = "The identifiability of covarion models in phylogenetics."
+url = "https://doi.org/10.1109/tcbb.2008.52"
+kind = "theory"
+root = "Allman2009Covarion"
+status = "todo"
+
+[[paper]]
+id = "allman2010"
+family = 2
+order = 13
+authors = "Allman, Holder, Rhodes"
+year = "2010"
+title = "Estimating trees from filtered data: identifiability of models for morphological phylogenetics."
+url = "https://doi.org/10.1016/j.jtbi.2009.12.001"
+kind = "theory"
+root = "Allman2010"
+status = "todo"
+
+[[paper]]
+id = "wu2010"
+family = 2
+order = 14
+authors = "Wu, Susko"
+year = "2010"
+title = "Rate-variation need not defeat phylogenetic inference through pairwise sequence comparisons"
+url = "https://doi.org/10.1016/j.jtbi.2009.12.022"
+kind = "theory"
+root = "Wu2010"
+status = "todo"
+
+[[paper]]
+id = "chai2011"
+family = 2
+order = 15
+authors = "Chai, Housworth"
+year = "2011"
+title = "On Rogers' Proof of Identifiability for the GTR + Γ + I Model"
+url = "https://doi.org/10.1093/sysbio/syr023"
+kind = "theory"
+root = "Chai2011"
+status = "todo"
+
+[[paper]]
+id = "ponciano2012"
+family = 2
+order = 16
+authors = "Ponciano et al."
+year = "2012"
+title = "Assessing Parameter Identifiability in Phylogenetic Models Using Data Cloning"
+url = "https://doi.org/10.1093/sysbio/sys055"
 kind = "theory+algorithm"
-root = "Xue2026"
+root = "Ponciano2012"
+status = "todo"
+
+[[paper]]
+id = "mossel2013"
+family = 2
+order = 17
+authors = "Mossel, Roch"
+year = "2013"
+title = "Identifiability and inference of non-parametric rates-across-sites models on large-scale phylogenies"
+url = "https://doi.org/10.1007/s00285-012-0571-4"
+kind = "theory"
+root = "Mossel2013"
+status = "todo"
+
+[[paper]]
+id = "mcgahan2016"
+family = 2
+order = 18
+authors = "McGahan"
+year = "2016"
+title = "GTR+Gamma+I model identifiability using a discrete gamma distribution"
+url = "https://math.indiana.edu/documents/reu/reu2016.pdf"
+kind = "theory"
+root = "Mcgahan2016"
+status = "todo"
+
+[[paper]]
+id = "gross2017"
+family = 2
+order = 19
+authors = "Gross, Long"
+year = "2017"
+title = "Distinguishing Phylogenetic Networks"
+url = "https://doi.org/10.1137/17m1134238"
+kind = "theory"
+root = "Gross2017"
+status = "todo"
+
+[[paper]]
+id = "kaehler2017"
+family = 2
+order = 20
+authors = "Kaehler"
+year = "2017"
+title = "Full reconstruction of non-stationary strand-symmetric models on rooted phylogenies"
+url = "https://doi.org/10.1016/j.jtbi.2017.03.007"
+kind = "theory"
+root = "Kaehler2017"
+status = "todo"
+
+[[paper]]
+id = "francis2018-identifiability"
+family = 2
+order = 21
+authors = "Francis, Moulton"
+year = "2018"
+title = "Identifiability of tree-child phylogenetic networks under a probabilistic recombination-mutation model of evolution"
+url = "https://doi.org/10.1016/j.jtbi.2018.03.011"
+kind = "theory"
+root = "Francis2018Identifiability"
+status = "todo"
+
+[[paper]]
+id = "hollering2019"
+family = 2
+order = 22
+authors = "Hollering, Sullivant"
+year = "2019"
+title = "Identifiability in Phylogenetics using Algebraic Matroids"
+url = "https://arxiv.org/abs/1909.13754"
+kind = "theory"
+root = "Hollering2019"
+status = "todo"
+
+[[paper]]
+id = "durden2019"
+family = 2
+order = 23
+authors = "Durden, Sullivant"
+year = "2019"
+title = "Identifiability of Phylogenetic Parameters from k-mer Data Under the Coalescent"
+url = "https://doi.org/10.1007/s11538-018-0399-1"
+kind = "theory"
+root = "Durden2019"
+status = "todo"
+
+[[paper]]
+id = "borges2020"
+family = 2
+order = 24
+authors = "Borges, Kosiol"
+year = "2020"
+title = "Consistency and identifiability of the polymorphism-aware phylogenetic models"
+url = "https://doi.org/10.1016/j.jtbi.2019.110074"
+kind = "theory"
+root = "Borges2020"
+status = "todo"
+
+[[paper]]
+id = "gross2021"
+family = 2
+order = 25
+authors = "Gross et al."
+year = "2021"
+title = "Distinguishing level-1 phylogenetic networks on the basis of data generated by Markov processes."
+url = "https://doi.org/10.1007/s00285-021-01653-8"
+kind = "theory"
+root = "Gross2021"
+status = "todo"
+
+[[paper]]
+id = "legried2022-class"
+family = 2
+order = 26
+authors = "Legried, Terhorst"
+year = "2022"
+title = "A class of identifiable phylogenetic birth–death models"
+url = "https://doi.org/10.1073/pnas.2119513119"
+kind = "theory"
+root = "Legried2022Class"
+status = "todo"
+
+[[paper]]
+id = "legried2022-identifiability"
+family = 2
+order = 27
+authors = "Legried, Terhorst"
+year = "2022"
+title = "Identifiability and inference of phylogenetic birth-death models"
+url = "https://doi.org/10.1101/2022.08.26.505438"
+kind = "theory"
+root = "Legried2022Identifiability"
+status = "todo"
+
+[[paper]]
+id = "tiley2023"
+family = 2
+order = 28
+authors = "Tiley, Liu, Solís-Lemus"
+year = "2023"
+title = "Extracting diamonds: Identifiability of 4-node cycles in level-1 phylogenetic networks under a pseudolikelihood coalescent model"
+url = "https://doi.org/10.1101/2023.10.25.564087"
+kind = "theory"
+root = "Tiley2023"
+status = "todo"
+
+[[paper]]
+id = "xu2023"
+family = 2
+order = 29
+authors = "Xu, Ané"
+year = "2023"
+title = "Identifiability of local and global features of phylogenetic networks from average distances"
+url = "https://doi.org/10.1007/s00285-022-01847-8"
+kind = "theory"
+root = "Xu2023"
+status = "todo"
+
+[[paper]]
+id = "casanellas2024"
+family = 2
+order = 30
+authors = "Casanellas, Garrote-López, Zwiernik"
+year = "2024"
+title = "Identifiability in robust estimation of tree structured models"
+url = "https://doi.org/10.3150/22-bej1477"
+kind = "theory"
+root = "Casanellas2024"
+status = "todo"
+
+[[paper]]
+id = "kubatko2024"
+family = 2
+order = 31
+authors = "Kubatko, Leonard, Chifman"
+year = "2024"
+title = "Identifiability of speciation times under the multispecies coalescent"
+url = "https://doi.org/10.1016/j.jtbi.2024.111927"
+kind = "theory"
+root = "Kubatko2024"
+status = "todo"
+
+[[paper]]
+id = "englander2025"
+family = 2
+order = 32
+authors = "Englander et al."
+year = "2025"
+title = "Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model"
+url = "https://doi.org/10.1101/2025.04.18.649493"
+kind = "theory"
+root = "Englander2025"
+status = "todo"
+
+[[paper]]
+id = "f81-gamma-invariant"
+family = 2
+order = 33
+authors = "random-notes contributors"
+year = "2026"
+title = "Four taxa identify the F81 model with gamma rates and invariant sites"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/f81-gamma-invariant/paper/paper.tex"
+kind = "theory"
+root = "F81GammaInvariant"
+status = "todo"
+
+[[paper]]
+id = "covarion-identifiability"
+family = 2
+order = 34
+authors = "random-notes contributors"
+year = "2026"
+title = "Identifying covarion trees with arbitrarily many hidden classes"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/covarion-identifiability/paper.tex"
+kind = "theory"
+root = "CovarionIdentifiability"
+status = "todo"
+
+[[paper]]
+id = "finite-rate-pairwise"
+family = 2
+order = 35
+authors = "random-notes contributors"
+year = "2026"
+title = "Identifying discrete site rates and an unrooted phylogeny from pairwise sequence distributions"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/finite-rate-pairwise/paper/paper.tex"
+kind = "theory+algorithm"
+root = "FiniteRatePairwise"
+status = "todo"
+
+[[paper]]
+id = "pairwise-rate-calibration"
+family = 2
+order = 36
+authors = "random-notes contributors"
+year = "2026"
+title = "Identifying gamma rate variation from three taxa without a molecular clock"
+url = "https://github.com/vltanh/random-notes/blob/ac6b9c4a5a41109ccebf2f9197caccfc4caaed23/pairwise-rate-calibration/paper.tex"
+kind = "theory+algorithm"
+root = "PairwiseRateCalibration"
+status = "todo"
+
+[[paper]]
+id = "brits2026"
+family = 2
+order = 37
+authors = "Brits et al."
+year = "2026"
+title = "On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks"
+url = "https://arxiv.org/abs/2607.12919"
+kind = "theory"
+root = "Brits2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -253,9 +927,21 @@ root = "Stefankovic2007"
 status = "todo"
 
 [[paper]]
-id = "allman2011-mixtures"
+id = "matsen2008"
 family = 3
 order = 3
+authors = "Matsen, Mossel, Steel"
+year = "2008"
+title = "Mixed-up Trees: the Structure of Phylogenetic Mixtures"
+url = "https://doi.org/10.1007/s11538-007-9293-y"
+kind = "theory"
+root = "Matsen2008"
+status = "todo"
+
+[[paper]]
+id = "allman2011-mixtures"
+family = 3
+order = 4
 authors = "Allman et al."
 year = "2011"
 title = "Identifiability of Two-Tree Mixtures for Group-Based Models"
@@ -265,9 +951,21 @@ root = "Allman2011Mixtures"
 status = "todo"
 
 [[paper]]
+id = "mossel2011-mixtures"
+family = 3
+order = 5
+authors = "Mossel, Roch"
+year = "2011"
+title = "Phylogenetic mixtures: Concentration of measure in the large-tree limit"
+url = "https://doi.org/10.1214/11-aap837"
+kind = "theory"
+root = "Mossel2011Mixtures"
+status = "todo"
+
+[[paper]]
 id = "rhodes2012"
 family = 3
-order = 4
+order = 6
 authors = "Rhodes, Sullivant"
 year = "2012"
 title = "Identifiability of Large Phylogenetic Mixture Models"
@@ -277,9 +975,33 @@ root = "Rhodes2012"
 status = "todo"
 
 [[paper]]
+id = "sullivant2012"
+family = 3
+order = 7
+authors = "Sullivant"
+year = "2012"
+title = "The Disentangling Number for Phylogenetic Mixtures"
+url = "https://doi.org/10.1137/110843459"
+kind = "theory"
+root = "Sullivant2012"
+status = "todo"
+
+[[paper]]
+id = "casanellas2012"
+family = 3
+order = 8
+authors = "Casanellas, Fernández-Sánchez, Kedzierska"
+year = "2012"
+title = "The space of phylogenetic mixtures for equivariant models"
+url = "https://doi.org/10.1186/1748-7188-7-33"
+kind = "theory"
+root = "Casanellas2012"
+status = "todo"
+
+[[paper]]
 id = "allman2012"
 family = 3
-order = 5
+order = 9
 authors = "Allman, Rhodes, Sullivant"
 year = "2012"
 title = "When Do Phylogenetic Mixture Models Mimic Other Phylogenetic Models?"
@@ -288,14 +1010,98 @@ kind = "theory"
 root = "Allman2012"
 status = "todo"
 
+[[paper]]
+id = "long2015"
+family = 3
+order = 10
+authors = "Long, Sullivant"
+year = "2015"
+title = "Identifiability of 3-class Jukes–Cantor mixtures"
+url = "https://doi.org/10.1016/j.aam.2014.12.003"
+kind = "theory"
+root = "Long2015"
+status = "todo"
+
+[[paper]]
+id = "casanellas2017"
+family = 3
+order = 11
+authors = "Casanellas, Steel"
+year = "2017"
+title = "Phylogenetic mixtures and linear invariants for equal input models"
+url = "https://doi.org/10.1007/s00285-016-1055-8"
+kind = "theory"
+root = "Casanellas2017"
+status = "todo"
+
+[[paper]]
+id = "banos2019-dimensions"
+family = 3
+order = 12
+authors = "Baños et al."
+year = "2019"
+title = "Dimensions of Group-Based Phylogenetic Mixtures."
+url = "https://doi.org/10.1007/s11538-018-0489-0"
+kind = "theory"
+root = "Banos2019Dimensions"
+status = "todo"
+
+[[paper]]
+id = "yourdkhani2021"
+family = 3
+order = 13
+authors = "Yourdkhani, Allman, Rhodes"
+year = "2021"
+title = "Parameter Identifiability for a Profile Mixture Model of Protein Evolution"
+url = "https://doi.org/10.1089/cmb.2020.0315"
+kind = "theory"
+root = "Yourdkhani2021"
+status = "todo"
+
+[[paper]]
+id = "banos2024"
+family = 3
+order = 14
+authors = "Baños, Susko, Roger"
+year = "2024"
+title = "Is Over-parameterization a Problem for Profile Mixture Models?"
+url = "https://doi.org/10.1093/sysbio/syad063"
+kind = "theory"
+root = "Banos2024"
+status = "todo"
+
+[[paper]]
+id = "kagy2026"
+family = 3
+order = 15
+authors = "Kagy, Sullivant"
+year = "2026"
+title = "Identifiability of Large Phylogenetic Mixtures for Many Phylogenetic Model Structures"
+url = "https://doi.org/10.1007/s11538-026-01782-5"
+kind = "theory"
+root = "Kagy2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 4. Spectral and algebraic reconstruction algorithms
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "eriksson2005"
+id = "rius2005"
 family = 4
 order = 1
+authors = "Rius, Fernández-Sánchez"
+year = "2005"
+title = "A new phylogenetic reconstruction method based on invariants"
+url = "https://www.semanticscholar.org/paper/1028f98912522475585a4a34df6f06fcc95454d4"
+kind = "method"
+root = "Rius2005"
+status = "todo"
+
+[[paper]]
+id = "eriksson2005"
+family = 4
+order = 2
 authors = "Eriksson"
 year = "2005"
 title = "Tree Construction Using Singular Value Decomposition"
@@ -307,7 +1113,7 @@ status = "todo"
 [[paper]]
 id = "casanellas2007"
 family = 4
-order = 2
+order = 3
 authors = "Casanellas, Fernández-Sánchez"
 year = "2007"
 title = "Performance of a New Invariants Method on Homogeneous and Nonhomogeneous Quartet Trees"
@@ -317,9 +1123,34 @@ root = "Casanellas2007"
 status = "todo"
 
 [[paper]]
+id = "spin"
+family = 4
+order = 4
+short = "SPIn"
+authors = "Kedzierska et al."
+year = "2011"
+title = "SPIn: Model Selection for Phylogenetic Mixtures via Linear Invariants"
+url = "https://doi.org/10.1093/molbev/msr259"
+kind = "method"
+root = "Spin"
+status = "todo"
+
+[[paper]]
+id = "holland2013"
+family = 4
+order = 5
+authors = "Holland, Jarvis, Sumner"
+year = "2013"
+title = "Low-Parameter Phylogenetic Inference Under the General Markov Model"
+url = "https://doi.org/10.1093/sysbio/sys072"
+kind = "method"
+root = "Holland2013"
+status = "todo"
+
+[[paper]]
 id = "fernandezsanchez2016"
 family = 4
-order = 3
+order = 6
 authors = "Fernández-Sánchez, Casanellas"
 year = "2016"
 title = "Invariant Versus Classical Quartet Inference When Evolution Is Heterogeneous Across Sites and Lineages"
@@ -328,3 +1159,39 @@ kind = "theory+algorithm"
 root = "FernandezSanchez2016"
 status = "todo"
 builds_on = ["casanellas2007"]
+
+[[paper]]
+id = "jaffe2020"
+family = 4
+order = 7
+authors = "Jaffe et al."
+year = "2020"
+title = "Spectral neighbor joining for reconstruction of latent tree Models"
+url = "https://doi.org/10.1137/20m1365715"
+kind = "theory+algorithm"
+root = "Jaffe2020"
+status = "todo"
+
+[[paper]]
+id = "barton2022"
+family = 4
+order = 8
+authors = "Barton et al."
+year = "2022"
+title = "Statistical learning with phylogenetic network invariants"
+url = "https://arxiv.org/abs/2211.11919"
+kind = "method"
+root = "Barton2022"
+status = "todo"
+
+[[paper]]
+id = "wu2024"
+family = 4
+order = 9
+authors = "Wu, Solís-Lemus"
+year = "2024"
+title = "Ultrafast learning of four-node hybridization cycles in phylogenetic networks using algebraic invariants"
+url = "https://doi.org/10.1093/bioadv/vbae014"
+kind = "theory+algorithm"
+root = "Wu2024"
+status = "todo"
