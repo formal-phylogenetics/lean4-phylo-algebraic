@@ -31,6 +31,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
+#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
+#               through it
 
 [[family]]
 id = 1
@@ -66,6 +68,7 @@ url = "https://doi.org/10.1093/oxfordjournals.molbev.a040433"
 kind = "theory+algorithm"
 root = "Lake1987"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "cavender1987"
@@ -78,6 +81,7 @@ url = "https://doi.org/10.1007/BF01890075"
 kind = "theory"
 root = "Cavender1987"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "hendy1989"
@@ -138,6 +142,7 @@ url = "https://doi.org/10.1006/aama.1993.1011"
 kind = "theory"
 root = "Szekely1993"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "evans1993"
@@ -270,6 +275,7 @@ url = "https://doi.org/10.1089/cmb.2005.12.204"
 kind = "theory"
 root = "Sturmfels2005"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "allman2008-ideals"
@@ -490,6 +496,7 @@ url = "https://doi.org/10.1016/S0025-5564(96)00075-2"
 kind = "theory"
 root = "Chang1996"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "cryan1998"
@@ -538,6 +545,7 @@ url = "https://doi.org/10.1089/cmb.2006.13.1101"
 kind = "theory"
 root = "Allman2006"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "allman2008-gamma"
@@ -866,6 +874,7 @@ url = "https://doi.org/10.1080/10635150701627304"
 kind = "theory"
 root = "Matsen2007"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "stefankovic2007"
@@ -926,6 +935,7 @@ url = "https://doi.org/10.1007/s11538-011-9672-2"
 kind = "theory"
 root = "Rhodes2012"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sullivant2012"
@@ -1062,6 +1072,7 @@ url = "https://doi.org/10.1017/CBO9780511610684.023"
 kind = "theory+algorithm"
 root = "Eriksson2005"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "casanellas2007"
