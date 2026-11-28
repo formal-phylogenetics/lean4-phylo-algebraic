@@ -4,9 +4,10 @@
 #
 # Started on 2026-11-25 from the maintainer's division of the collection into hubs of inference and
 # hubs of theory. The families, their papers and the order of the papers in each, by year, are those
-# of the maintainer's catalogue of the field (2026-11-28). The citations of the entries made before
-# it were checked against Crossref; the others are the catalogue's. Each formalization records the
-# exact citation in its Phase 0, and corrects the entry here.
+# of the maintainer's catalogue of the field (2026-11-28), but for its drafts, which are not
+# published. The citations of the entries made before it were checked against Crossref; the others
+# are the catalogue's. Each formalization records the exact citation in its Phase 0, and corrects
+# the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -839,57 +840,9 @@ root = "Englander2025"
 status = "todo"
 
 [[paper]]
-id = "f81-gamma-invariant"
-family = 2
-order = 33
-authors = "random-notes contributors"
-year = "2026"
-title = "Four taxa identify the F81 model with gamma rates and invariant sites"
-url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/f81-gamma-invariant/paper/paper.tex"
-kind = "theory"
-root = "F81GammaInvariant"
-status = "todo"
-
-[[paper]]
-id = "covarion-identifiability"
-family = 2
-order = 34
-authors = "random-notes contributors"
-year = "2026"
-title = "Identifying covarion trees with arbitrarily many hidden classes"
-url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/covarion-identifiability/paper.tex"
-kind = "theory"
-root = "CovarionIdentifiability"
-status = "todo"
-
-[[paper]]
-id = "finite-rate-pairwise"
-family = 2
-order = 35
-authors = "random-notes contributors"
-year = "2026"
-title = "Identifying discrete site rates and an unrooted phylogeny from pairwise sequence distributions"
-url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/finite-rate-pairwise/paper/paper.tex"
-kind = "theory+algorithm"
-root = "FiniteRatePairwise"
-status = "todo"
-
-[[paper]]
-id = "pairwise-rate-calibration"
-family = 2
-order = 36
-authors = "random-notes contributors"
-year = "2026"
-title = "Identifying gamma rate variation from three taxa without a molecular clock"
-url = "https://github.com/vltanh/random-notes/blob/ac6b9c4a5a41109ccebf2f9197caccfc4caaed23/pairwise-rate-calibration/paper.tex"
-kind = "theory+algorithm"
-root = "PairwiseRateCalibration"
-status = "todo"
-
-[[paper]]
 id = "brits2026"
 family = 2
-order = 37
+order = 33
 authors = "Brits et al."
 year = "2026"
 title = "On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks"

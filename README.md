@@ -28,10 +28,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Phylogenetic invariants and Fourier methods](#1-phylogenetic-invariants-and-fourier-methods) | 33 | 0 | 0 | 0 | 33 |
-| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 37 | 0 | 0 | 0 | 37 |
+| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 33 | 0 | 0 | 0 | 33 |
 | [3. Mixture models and nonidentifiability](#3-mixture-models-and-nonidentifiability) | 15 | 0 | 0 | 0 | 15 |
 | [4. Spectral and algebraic reconstruction algorithms](#4-spectral-and-algebraic-reconstruction-algorithms) | 9 | 0 | 0 | 0 | 9 |
-| **All** | **94** | **0** | **0** | **0** | **94** |
+| **All** | **90** | **0** | **0** | **0** | **90** |
 
 <!-- END catalog:summary -->
 
@@ -115,10 +115,6 @@ the algebra it rests on is here.
 - [ ] Casanellas, Garrote-López, Zwiernik (2024), [Identifiability in robust estimation of tree structured models](https://doi.org/10.3150/22-bej1477)
 - [ ] Kubatko, Leonard, Chifman (2024), [Identifiability of speciation times under the multispecies coalescent](https://doi.org/10.1016/j.jtbi.2024.111927)
 - [ ] Englander et al. (2025), [Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model](https://doi.org/10.1101/2025.04.18.649493)
-- [ ] random-notes contributors (2026), [Four taxa identify the F81 model with gamma rates and invariant sites](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/f81-gamma-invariant/paper/paper.tex)
-- [ ] random-notes contributors (2026), [Identifying covarion trees with arbitrarily many hidden classes](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/covarion-identifiability/paper.tex)
-- [ ] random-notes contributors (2026), [Identifying discrete site rates and an unrooted phylogeny from pairwise sequence distributions](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/finite-rate-pairwise/paper/paper.tex)
-- [ ] random-notes contributors (2026), [Identifying gamma rate variation from three taxa without a molecular clock](https://github.com/vltanh/random-notes/blob/ac6b9c4a5a41109ccebf2f9197caccfc4caaed23/pairwise-rate-calibration/paper.tex)
 - [ ] Brits et al. (2026), [On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks](https://arxiv.org/abs/2607.12919)
 
 ### 3. Mixture models and nonidentifiability
