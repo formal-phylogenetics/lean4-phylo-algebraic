@@ -28,10 +28,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Phylogenetic invariants and Fourier methods](#1-phylogenetic-invariants-and-fourier-methods) | 33 | 0 | 0 | 0 | 33 |
-| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 33 | 0 | 0 | 0 | 33 |
+| [2. Topological and parametric identifiability](#2-topological-and-parametric-identifiability) | 34 | 0 | 0 | 0 | 34 |
 | [3. Mixture models and nonidentifiability](#3-mixture-models-and-nonidentifiability) | 15 | 0 | 0 | 0 | 15 |
 | [4. Spectral and algebraic reconstruction algorithms](#4-spectral-and-algebraic-reconstruction-algorithms) | 9 | 0 | 0 | 0 | 9 |
-| **All** | **90** | **0** | **0** | **0** | **90** |
+| **All** | **91** | **0** | **0** | **0** | **91** |
 
 <!-- END catalog:summary -->
 
@@ -92,6 +92,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Allman, Rhodes (2004), [Quartets and Parameter Recovery for the General Markov Model of Sequence Mutation](https://doi.org/10.1155/S1687120004020283)
 - [ ] Evans, Warnow (2004), [Unidentifiable divergence times in rates-across-sites models](https://doi.org/10.1109/tcbb.2004.34)
 - [ ] ★ Allman, Rhodes (2006), [The Identifiability of Tree Topology for Phylogenetic Models, Including Covarion and Mixture Models](https://doi.org/10.1089/cmb.2006.13.1101)
+- [ ] Evans, Ringe, Warnow (2006), [Inference of divergence times as a statistical inverse problem](http://www.stat.berkeley.edu/users/evans/660.pdf)
 - [ ] Allman, Ané, Rhodes (2008), [Identifiability of a Markovian Model of Molecular Evolution with Gamma-Distributed Rates](https://doi.org/10.1239/aap/1208358894)
 - [ ] Allman, Rhodes (2008), [Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites](https://doi.org/10.1016/j.mbs.2007.09.001)
 - [ ] Steel (2009), [A basic limitation on inferring phylogenies by pairwise sequence comparisons](https://doi.org/10.1016/j.jtbi.2008.10.010)

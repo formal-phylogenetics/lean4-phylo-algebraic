@@ -16,7 +16,10 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability or characterization theorem), "theory+algorithm",
-#               or "method"
+#               "theory+method", "method", "evaluation" (a study of methods on data, with
+#               definitions or claims worth formalizing), "method+evaluation", "theory+evaluation",
+#               or "survey" (a synthesis of a field or a problem: its results, methods and open
+#               questions)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -548,9 +551,22 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "allman2008-gamma"
+id = "evans2006-divergence"
 family = 2
 order = 8
+authors = "Evans, Ringe, Warnow"
+year = "2006"
+title = "Inference of divergence times as a statistical inverse problem"
+url = "http://www.stat.berkeley.edu/users/evans/660.pdf"
+kind = "theory"
+root = "Evans2006Divergence"
+status = "todo"
+builds_on = ["evans2004"]
+
+[[paper]]
+id = "allman2008-gamma"
+family = 2
+order = 9
 authors = "Allman, Ané, Rhodes"
 year = "2008"
 title = "Identifiability of a Markovian Model of Molecular Evolution with Gamma-Distributed Rates"
@@ -562,7 +578,7 @@ status = "todo"
 [[paper]]
 id = "allman2008"
 family = 2
-order = 9
+order = 10
 authors = "Allman, Rhodes"
 year = "2008"
 title = "Identifying Evolutionary Trees and Substitution Parameters for the General Markov Model with Invariable Sites"
@@ -574,7 +590,7 @@ status = "todo"
 [[paper]]
 id = "steel2009"
 family = 2
-order = 10
+order = 11
 authors = "Steel"
 year = "2009"
 title = "A basic limitation on inferring phylogenies by pairwise sequence comparisons"
@@ -586,7 +602,7 @@ status = "todo"
 [[paper]]
 id = "allman2009-identifiability"
 family = 2
-order = 11
+order = 12
 authors = "Allman, Matias, Rhodes"
 year = "2009"
 title = "Identifiability of parameters in latent structure models with many observed variables"
@@ -598,7 +614,7 @@ status = "todo"
 [[paper]]
 id = "allman2009-covarion"
 family = 2
-order = 12
+order = 13
 authors = "Allman, Rhodes"
 year = "2009"
 title = "The identifiability of covarion models in phylogenetics"
@@ -610,7 +626,7 @@ status = "todo"
 [[paper]]
 id = "allman2010"
 family = 2
-order = 13
+order = 14
 authors = "Allman, Holder, Rhodes"
 year = "2010"
 title = "Estimating trees from filtered data: identifiability of models for morphological phylogenetics"
@@ -622,7 +638,7 @@ status = "todo"
 [[paper]]
 id = "wu2010"
 family = 2
-order = 14
+order = 15
 authors = "Wu, Susko"
 year = "2010"
 title = "Rate-variation need not defeat phylogenetic inference through pairwise sequence comparisons"
@@ -634,7 +650,7 @@ status = "todo"
 [[paper]]
 id = "chai2011"
 family = 2
-order = 15
+order = 16
 authors = "Chai, Housworth"
 year = "2011"
 title = "On Rogers' Proof of Identifiability for the GTR + Γ + I Model"
@@ -646,7 +662,7 @@ status = "todo"
 [[paper]]
 id = "ponciano2012"
 family = 2
-order = 16
+order = 17
 authors = "Ponciano et al."
 year = "2012"
 title = "Assessing Parameter Identifiability in Phylogenetic Models Using Data Cloning"
@@ -658,7 +674,7 @@ status = "todo"
 [[paper]]
 id = "mossel2013"
 family = 2
-order = 17
+order = 18
 authors = "Mossel, Roch"
 year = "2013"
 title = "Identifiability and inference of non-parametric rates-across-sites models on large-scale phylogenies"
@@ -670,7 +686,7 @@ status = "todo"
 [[paper]]
 id = "mcgahan2016"
 family = 2
-order = 18
+order = 19
 authors = "McGahan"
 year = "2016"
 title = "GTR+Γ+I model identifiability using a discrete gamma distribution"
@@ -682,7 +698,7 @@ status = "todo"
 [[paper]]
 id = "gross2017"
 family = 2
-order = 19
+order = 20
 authors = "Gross, Long"
 year = "2018"
 title = "Distinguishing Phylogenetic Networks"
@@ -694,7 +710,7 @@ status = "todo"
 [[paper]]
 id = "kaehler2017"
 family = 2
-order = 20
+order = 21
 authors = "Kaehler"
 year = "2017"
 title = "Full reconstruction of non-stationary strand-symmetric models on rooted phylogenies"
@@ -706,7 +722,7 @@ status = "todo"
 [[paper]]
 id = "francis2018-identifiability"
 family = 2
-order = 21
+order = 22
 authors = "Francis, Moulton"
 year = "2018"
 title = "Identifiability of tree-child phylogenetic networks under a probabilistic recombination-mutation model of evolution"
@@ -718,7 +734,7 @@ status = "todo"
 [[paper]]
 id = "hollering2019"
 family = 2
-order = 22
+order = 23
 authors = "Hollering, Sullivant"
 year = "2019"
 title = "Identifiability in Phylogenetics using Algebraic Matroids"
@@ -730,7 +746,7 @@ status = "todo"
 [[paper]]
 id = "durden2019"
 family = 2
-order = 23
+order = 24
 authors = "Durden, Sullivant"
 year = "2019"
 title = "Identifiability of Phylogenetic Parameters from k-mer Data Under the Coalescent"
@@ -742,7 +758,7 @@ status = "todo"
 [[paper]]
 id = "borges2020"
 family = 2
-order = 24
+order = 25
 authors = "Borges, Kosiol"
 year = "2020"
 title = "Consistency and identifiability of the polymorphism-aware phylogenetic models"
@@ -754,7 +770,7 @@ status = "todo"
 [[paper]]
 id = "gross2021"
 family = 2
-order = 25
+order = 26
 authors = "Gross et al."
 year = "2021"
 title = "Distinguishing level-1 phylogenetic networks on the basis of data generated by Markov processes"
@@ -766,7 +782,7 @@ status = "todo"
 [[paper]]
 id = "legried2022-class"
 family = 2
-order = 26
+order = 27
 authors = "Legried, Terhorst"
 year = "2022"
 title = "A class of identifiable phylogenetic birth–death models"
@@ -778,7 +794,7 @@ status = "todo"
 [[paper]]
 id = "legried2022-identifiability"
 family = 2
-order = 27
+order = 28
 authors = "Legried, Terhorst"
 year = "2023"
 title = "Identifiability and inference of phylogenetic birth–death models"
@@ -790,7 +806,7 @@ status = "todo"
 [[paper]]
 id = "tiley2023"
 family = 2
-order = 28
+order = 29
 authors = "Tiley, Liu, Solís-Lemus"
 year = "2025"
 title = "Extracting diamonds: identifiability of 4-node cycles in level-1 phylogenetic networks"
@@ -802,7 +818,7 @@ status = "todo"
 [[paper]]
 id = "xu2023"
 family = 2
-order = 29
+order = 30
 authors = "Xu, Ané"
 year = "2023"
 title = "Identifiability of local and global features of phylogenetic networks from average distances"
@@ -814,7 +830,7 @@ status = "todo"
 [[paper]]
 id = "casanellas2024"
 family = 2
-order = 30
+order = 31
 authors = "Casanellas, Garrote-López, Zwiernik"
 year = "2024"
 title = "Identifiability in robust estimation of tree structured models"
@@ -826,7 +842,7 @@ status = "todo"
 [[paper]]
 id = "kubatko2024"
 family = 2
-order = 31
+order = 32
 authors = "Kubatko, Leonard, Chifman"
 year = "2024"
 title = "Identifiability of speciation times under the multispecies coalescent"
@@ -838,7 +854,7 @@ status = "todo"
 [[paper]]
 id = "englander2025"
 family = 2
-order = 32
+order = 33
 authors = "Englander et al."
 year = "2025"
 title = "Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model"
@@ -850,7 +866,7 @@ status = "todo"
 [[paper]]
 id = "brits2026"
 family = 2
-order = 33
+order = 34
 authors = "Brits et al."
 year = "2026"
 title = "On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks"
